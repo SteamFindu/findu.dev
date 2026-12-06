@@ -52,10 +52,10 @@ export default function Layout() {
         </nav>
       </header>
       <div className="bgdiv h-100%">
+      </div>
+      <div className="gradientdiv h-100%"></div>
 
-      <BackgroundRipples />
 
-</div>
       <main className="grid min-h-full justify-center px-6 py-24 sm:py-32 lg:px-8 w-full flex-1 overflow-y-scroll z-1 -mt-20">
         <Outlet />
       </main>
